@@ -1,0 +1,19 @@
+{
+  "name": "sikkemha",
+  "version": "1.0.0",
+  "description": "A shared collection of favourite Pokémon",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "npx netlify-cli dev",
+    "start": "npm run dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "mongoose": "^9.13.0"
+  }
+}

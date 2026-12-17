@@ -1,0 +1,322 @@
+* {
+  margin: 0;
+}
+
+html{
+    /* background: linear-gradient(#c4f2f5, #0b7ee3); */
+    background: rgb(227, 228, 224);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+body{
+    /* text-align: center; */
+    /* justify-content: center; */
+    margin-top: 0;
+    margin-left: 0;
+    margin-right: 0;
+    font-family: 'TwentiethCenturyMedium';
+  }
+
+.bg {
+  background-color: #254449;
+  padding: 2rem;
+  border-radius: 5rem;
+  margin-left: 10em;
+  margin-right: 10em;
+  margin-top: 4em;
+  margin-bottom: 4em;
+  text-align: center;
+  box-shadow: 0 0 2rem rgba(95, 108, 102, 0.5);
+}
+
+.mainTitle {
+  background-color: rgb(169, 202, 147);
+}
+h1 {
+  margin-left: 1em;
+  font-size: 5em;
+  border-radius: 1.2rem;
+  padding-bottom: 2rem;
+  padding-top: 1rem;
+  font-family: playfair display;
+}
+h2 {
+  font-size: 2rem;
+}
+
+.homeInfo {
+  text-align: left;
+  margin-left: 5em;
+  margin-top: 3em;
+}
+.homedesc {
+  padding-bottom: 2rem;
+  font-size: 1.3rem;
+}
+
+.meal-image {
+  max-height: 30rem;
+  border-radius: 5rem;
+}
+
+.meal-name {
+  background: none;
+  box-shadow: none;
+  cursor: pointer;
+  font: inherit;
+  margin: 0;
+  padding: 0;
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.15em;
+  color: rgb(169, 202, 147)
+}
+.meal-name:hover {
+  background: none;
+  transform: none;
+}
+
+.meal-details {
+  box-sizing: border-box;
+  left: 50%;
+  top: 50%;
+  margin: 0;
+  transform: translate(-50%, -50%);
+  max-height: 85vh;
+  max-width: min(42rem, 90vw);
+  overflow: auto;
+  text-align: left;
+}
+.meal-details-close {
+  display: block;
+  font-size: 1rem;
+  margin: 0 0 1rem auto;
+  padding: 0.75rem 1.25rem;
+}
+.meal-details-meta {
+  font-weight: bold;
+  margin: 0.5rem 0 1rem;
+}
+.meal-details h3 {
+  margin: 1.25rem 0 0.5rem;
+}
+.meal-instructions {
+  line-height: 1.5;
+  margin: 0.5rem 0 1rem;
+  white-space: pre-line;
+}
+.meal-details ul {
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+  padding-left: 1.5rem;
+}
+
+#favouriteBtn {
+  padding: 1rem;
+  background: none;
+}
+#favouriteBtn:hover {
+  transform: scale(1.2);
+}
+ .heartOutline {
+  height: 80px;
+ }
+
+button {
+  background-color: rgb(169, 202, 147);
+  border-radius: 2rem;
+  border: none;
+  font-size: 2rem;
+  padding-left: 3rem;
+  padding-right: 3rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  margin-top: 1.5rem;
+  font-family: 'TwentiethCenturyMedium';
+  transition: transform 0.3s;
+}
+button:hover {
+  cursor: pointer;
+  background: rgb(169, 202, 147);
+  transform: scale(1.05);
+}
+
+
+footer {
+    padding: 1rem; 
+    margin-top: 5rem;
+    font-family: 'TwentiethCenturyLightItalic'
+}
+.footerHome {
+  padding-left: 5em;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  margin-bottom: 1em;
+  font-size: 1.5rem;
+  background-color: rgb(169, 202, 147);
+  font-family: Playfair Display;
+  font-weight: 700;
+}
+.footerdesc {
+  margin-left: 6.5em;
+  margin-bottom: 1em;
+}
+
+.favourite-meals {
+  display: flex;
+  gap: 3rem;
+  padding: 1.5rem;
+}
+.favourite-meal {
+  display: flex;
+}
+.favourite-meal img {
+  height: 10rem;
+  width: 10rem;
+  object-fit: cover;
+}
+.favourite-meal-name {
+  background: none;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.favourite-meal-name:hover {
+  background: none;
+}
+
+
+
+
+[popover] {
+  padding: 2rem 2rem 3rem;
+  border-radius: 1rem;
+  border: none;
+  filter: drop-shadow(0 0 2rem rgba(0, 0, 0, 0.3));
+}
+
+[popover]::backdrop {
+  backdrop-filter: blur(3px);
+}
+
+
+[popover] .profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 75vw;
+}
+
+fieldset {
+  border: none;
+}
+
+footer {
+  padding: 2rem;
+}
+
+header img {
+  width: 80px;
+  padding: 1.2rem 0.8rem 0;
+}
+
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem;
+}
+
+button.close {
+  align-self: end;
+  position: relative;
+  z-index: 10;
+  /* ensure that the button is on top of the subsequent text */
+  cursor: pointer;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+
+
+.stats {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+
+@media (min-width: 768px) {
+  .details {
+    flex-direction: row;
+    gap: 2rem;
+  }
+
+  .stats {
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+}
+
+.stat {
+  width: 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.base-stat {
+  width: 3rem;
+  height: 3rem;
+  background: rgba(0, 0, 0, 0.3);
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.5rem;
+  border-radius: 3rem;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+
+}
+
+.stat-name {
+  font-weight: bold;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+
+.favourites,
+.favourites .listing {
+  background: #777777
+}
+
+/* Heart loading animation */
+.heart.loading,
+.heartOutline.loading {
+  animation: heartSpin 0.6s linear infinite;
+}
+
+@keyframes heartSpin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}

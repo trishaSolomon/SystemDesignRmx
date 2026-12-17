@@ -1,0 +1,13 @@
+[build]
+  # Netlify serves the frontend from public and deploys the API functions separately.
+  publish = "public"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[functions]
+  node_bundler = "esbuild"
+
+[dev]
+  framework = "#static"

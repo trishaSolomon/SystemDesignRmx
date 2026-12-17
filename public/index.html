@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Meal It</title>
+  <!-- Dom Purify library helps to Sanitize dynamic HTML strings.-->
+  <script
+    src="https://cdn.jsdelivr.net/npm/dompurify@3.2.7/dist/purify.min.js"
+    integrity="sha256-QM/0krVDU6Vc35/7NpeGU5/7fVTSX5fdSh6JdbMJw10="
+    crossorigin="anonymous"
+  ></script>
+  <!-- Twentieth Century font via Monotype.com --->
+  <link href="https://cdn.fonts.net/kit/7b6b1e00-8b68-11ec-9ce3-0220834439f4/7b6b1e00-8b68-11ec-9ce3-0220834439f4.css" rel="stylesheet"/>
+  <!-- Playfair Display font via Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet" type="text/css"/>
+</head>
+
+<body>
+     <div class="mainTitle">
+      <h1>Meal It</h1>
+    </div>
+          <div class="homeInfo">
+        <h2>Find Your Next Munch</h2>
+        <h3 class="homedesc">
+          Whatever you crave for lunch or dinner is just a button press away.<br><br>
+          Save the meal on screen with the heart icon.
+        </h3>
+      </div>
+    <div class="bg">
+
+
+          <p id="status"></p>
+          <!-- api endpoint can be seen on console. 404 = error -->
+          <section id="statusMeal"> 
+            <!-- result will get added here by javascript. -->
+          <div class="meal-content">
+            <img id="mealImage" class="meal-image">
+            <div class="info"> 
+              <h2><button id="randomMealName" class="meal-name" type="button" 
+                popovertarget="mealDetails" disabled></button></h2>
+            </div>
+
+          <div>
+            <button id="favouriteBtn">
+            <img src="heart-outline.svg" class="heartOutline" alt="Add to Favourites"></image>
+          </button>
+          </div>
+          
+          
+          <div>
+            <button id="randomizeBtn">
+            Get Another Meal
+            </button>
+        </div>
+          
+
+        </div> 
+        </section> 
+
+
+        <!-- Meal popup info -->
+        <section id="mealDetails" class="meal-details" popover aria-labelledby="mealDetailsTitle">
+          <button class="meal-details-close" type="button" popovertarget="mealDetails"
+           popovertargetaction="hide">Close</button>
+          <div id="mealDetailsContent">
+          </div>
+        </section>
+
+    </div>
+
+
+  <!-- faves header-->
+  <div class="footerHome">
+    <p>Your Favourite Meals</p>
+  </div>
+    <h3 class="footerdesc">
+      The meals you like will show up here.<br><br>
+      Review meal details with the image.
+    </h3>
+  <!-- fave meals will show up here. -->
+  <section id="favouriteMeals" class="favourite-meals" aria-live="polite">
+  </section>
+
+
+  <script
+    src="main.js"
+    type="module"
+  ></script>
+</body>
+
+</html>
